@@ -28,12 +28,4 @@ Doel van de plugin is om gebruikers van kaartmateriaal gemakkelijk toegang te ge
   - Kies of de plugin automatisch opstart bij het openen van QGIS
   - Kies of en waar je naartoe zoomt bij het inladen van je eerste kaartlaag
 
----
-
-## 🤖 Installatie
-
-Op dit moment is de plugin niet beschikbaar via de ingebouwde plugin manager van QGIS. Om de plugin te installeren kan je de volgende stappen zetten:
-- Download deze repository op github via Code > Download ZIP
-- Open QGIS en ga naar de plugin manager
-- Kies 'Installeren vanuit ZIP' en selecteer het zip-bestand
 
