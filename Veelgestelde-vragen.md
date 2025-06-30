@@ -1,0 +1,1 @@
+Vragen en foutmeldingen; wat als je je geexporteerde afbeelding niet kan vinden bijvoorbeeld.
