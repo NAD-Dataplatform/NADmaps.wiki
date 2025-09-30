@@ -1,4 +1,4 @@
-# Workshop zelf aan de slag met QGIS
+# QGIS: De basis
 
 ## Plugin installeren
 
