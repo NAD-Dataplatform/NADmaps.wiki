@@ -10,13 +10,13 @@ Benodigdheden:
 Na deze workshop kun je:
 * Gebruik maken van de NAD plugin.
 * Kaartlagen toevoegen vanuit de NAD plugin.
-* Een export maken van het canvas.
+* Een export maken naar afbeelding of pdf.
 
 ## Plugin installeren
 
 Er zijn verschillende manieren om kaartlagen te openen in QGIS. Voor deze workshop gaan we gebruik maken van de NAD plugin.
 
-**Open QGIS**
+* Open QGIS
 
 Ga naar de plugin manager:
 * Klik bovenin op 'Plug-ins' > 'Plug-ins beheren en installeren ...'
@@ -124,12 +124,13 @@ De achtergrondkaart is geen onderdeel van de themaset. Om de kaart beter leesbaa
 
 [De exportfunctie wordt uitgebreid uitgelegd in dit onderdeel van de wiki](https://github.com/NAD-Dataplatform/NADmaps/wiki/2.-Gebruik-plugin#exporteren)
 
+Deze stappen kun je doen om met de exportfunctie aan de slag te gaan.
 * Maak een export van wat er nu zichtbaar is op het scherm.
 * Maak een aantal variaties:
- * PDF of PNG
- * Elementen aan/ uit
- * Papierformaat
- * Kwaliteit
+* * PDF of PNG
+* * Elementen aan/ uit
+* * Papierformaat
+* * Kwaliteit
 
 ## Instellingen
 
@@ -142,9 +143,10 @@ Het tabblad ziet er als volgt uit:
 
 <img width="508" height="585" alt="image" src="https://github.com/user-attachments/assets/5bbe9459-00bf-4805-abe0-51b9ee4644ab" />
 
-Voor deze workshop beperken we ons tot het tabje 'Werkgebied' en 'Automatisch opstarten'
+Voor deze workshop beperken we ons tot het tabje 'Werkgebied' en 'Automatisch opstarten'.
 
 **Werkgebied**
+
 Het is meestal niet nodig om een kaart van heel Nederland in te laden. Met deze optie kun je een standaard werkgebied opslaan en vervolgens een vinkje aanzetten om hier naartoe te zoomen als de plugin wordt gestart.
 
 * Zoek bovenin naar een locatie en bevestig de zoekopdracht (QGIS zoomt nu naar deze locatie).
