@@ -122,4 +122,38 @@ De achtergrondkaart is geen onderdeel van de themaset. Om de kaart beter leesbaa
 
 ## Exporteren
 
+[De exportfunctie wordt uitgebreid uitgelegd in dit onderdeel van de wiki](https://github.com/NAD-Dataplatform/NADmaps/wiki/2.-Gebruik-plugin#exporteren)
 
+* Maak een export van wat er nu zichtbaar is op het scherm.
+* Maak een aantal variaties:
+ * PDF of PNG
+ * Elementen aan/ uit
+ * Papierformaat
+ * Kwaliteit
+
+## Instellingen
+
+Tot slot is er een tabblad met Instellingen. Niet sexy, wel handig. Hier kun je onder andere:
+* De werkmap wijzigen
+* Een werkgebied kiezen
+* De plugin automatisch laten starten
+
+Het tabblad ziet er als volgt uit:
+
+<img width="508" height="585" alt="image" src="https://github.com/user-attachments/assets/5bbe9459-00bf-4805-abe0-51b9ee4644ab" />
+
+Voor deze workshop beperken we ons tot het tabje 'Werkgebied' en 'Automatisch opstarten'
+
+**Werkgebied**
+Het is meestal niet nodig om een kaart van heel Nederland in te laden. Met deze optie kun je een standaard werkgebied opslaan en vervolgens een vinkje aanzetten om hier naartoe te zoomen als de plugin wordt gestart.
+
+* Zoek bovenin naar een locatie en bevestig de zoekopdracht (QGIS zoomt nu naar deze locatie).
+* Klik vervolgens bij 'Werkgebied' op 'Opslaan' de zoekopdracht wordt nu overgenomen in het tekstveld.
+* Zet nu het vinkje 'Zoom naar dit gebied bij opstarten aan'
+
+De volgende keer dat je de NAD plugin opstart, zal de plugin automatisch zoomen naar de opgeslagen locatie.
+
+**Automatisch opstarten**
+
+Deze spreekt voor zich. Als je het vinkje aanzet dan zal de plugin automatisch openen nadat QGIS opgestart is.
+* Zet het vinkje aan.
