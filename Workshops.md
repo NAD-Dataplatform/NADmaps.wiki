@@ -52,8 +52,6 @@ Werkmap kiezen nog toevoegen
 ## Je eerste kaart inladen
 
 Nu de plugin succesvol is geïnstalleerd, kunnen we een kaart inladen.
-
-In de plugin is een grote verzameling van openbaar beschikbare kaarten te vinden.
 * Open het tabblad 'Alle kaartlagen'.
 
 Dat ziet er als volgt uit:
@@ -61,9 +59,20 @@ Dat ziet er als volgt uit:
 <img width="509" height="287" alt="image" src="https://github.com/user-attachments/assets/935f109a-10de-462a-900a-5975f0837465" />
 
 Voor nu laden we alleen een achtergrondkaart in.
-* Dubbelklik op 'Achtergrondkaart'
+* Dubbelklik op 'Achtergrondkaart'.
+
+De kaart van Nederland wordt nu zichtbaar. Hier kun je op inzoomen en heen en weer bewegen.
+
+In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen:
 
 <img width="508" height="172" alt="image" src="https://github.com/user-attachments/assets/0364c276-2b32-489c-8c98-fdb71d0ff457" />
+
+**Een locatie zoeken**
+
+Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk dit altijd zichtbaar is in de plugin.
+
+Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken op op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
+* Probeer dit uit met een gemeente/ plaats/ adres.
 
 Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
 
