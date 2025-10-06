@@ -160,9 +160,7 @@ De volgende keer dat je de NAD plugin opstart, zal de plugin automatisch zoomen 
 Deze spreekt voor zich. Als je het vinkje aanzet dan zal de plugin automatisch openen nadat QGIS opgestart is.
 * Zet het vinkje aan.
 
-**Einde**
-
-<img width="736" height="556" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
+**Afronding**
 
 We hebben de volgende onderwerpen behandeld:
 
@@ -172,3 +170,5 @@ We hebben de volgende onderwerpen behandeld:
 * Themasets
 * Exports maken
 * Plugin instellingen
+
+<img width="736" height="556" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
