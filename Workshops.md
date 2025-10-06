@@ -1,40 +1,67 @@
-# QGIS: De basis
+# De basis
+
+In deze workshop verkennen we de basisfunctionaliteiten van QGIS en de NAD plugin.
+
+Benodigdheden:
+* Een laptop waarop QGIS geïnstalleerd is. [Hier te downloaden](https://qgis.org/download/)
+* Een werkende internetverbinding.
+* Een muis (dit werkt vaak prettiger).
+
+Na deze workshop kun je:
+* Gebruik maken van de NAD plugin.
+* Kaartlagen toevoegen vanuit de NAD plugin.
+* Een export maken van het canvas.
 
 ## Plugin installeren
 
-Open QGIS
+Er zijn verschillende manieren om kaartlagen te openen in QGIS. Voor deze workshop gaan we gebruik maken van de NAD plugin.
 
-Ga naar de plugin manager
+**Open QGIS**
+
+Ga naar de plugin manager:
+* Klik bovenin op 'Plug-ins' > 'Plug-ins beheren en installeren ...'
 
 <img width="718" height="176" alt="image" src="https://github.com/user-attachments/assets/3bf48af5-e597-4a05-a991-30728d5d7e9c" />
 
-Dat ziet er als volgt uit
+De Plug-in manager wordt geopend, dit ziet er als volgt uit
 
 <img width="748" height="303" alt="image" src="https://github.com/user-attachments/assets/3a4b1b8f-1613-4cb9-8031-4a28208fb208" />
 
-Klik linksboven op 'Alles' 
+Klik linksboven op 'Alles'
 
 <img width="745" height="314" alt="image" src="https://github.com/user-attachments/assets/547f8686-82c1-412d-ab2f-dccb539cdb2e" />
 
-Typ in de zoekbalk 'NAD waterketen kaarten'
+* Typ in de zoekbalk 'NAD waterketen kaarten'.
+* Er blijft 1 zoekresultaat over.
 
 <img width="566" height="228" alt="image" src="https://github.com/user-attachments/assets/1983d027-7857-4448-815e-9bd9fbc5a218" />
 
-Klik rechtsonder op 'Plugin installeren'
+* Selecteer de plugin.
+* Klik rechtsonderin op 'Plugin installeren'.
 
 <img width="232" height="118" alt="image" src="https://github.com/user-attachments/assets/6ff6f9e4-1321-4c64-a24f-4e3e2d558206" />
 
-Er is nu een NAD knopje toegevoegd, klik hierop om de plugin te starten
+Er is nu een NAD knopje toegevoegd.
 
 <img width="43" height="36" alt="image" src="https://github.com/user-attachments/assets/92cfe449-389f-4826-9ebf-408016dc7714" />
+
+* Klik hierop om de plugin te starten.
 
 Werkmap kiezen nog toevoegen
 
 ## Je eerste kaart inladen
 
+Nu de plugin succesvol is geïnstalleerd, kunnen we een kaart inladen.
+
+In de plugin is een grote verzameling van openbaar beschikbare kaarten te vinden.
+* Open het tabblad 'Alle kaartlagen'.
+
+Dat ziet er als volgt uit:
+
 <img width="509" height="287" alt="image" src="https://github.com/user-attachments/assets/935f109a-10de-462a-900a-5975f0837465" />
 
-Zoek een locatie
+Voor nu laden we alleen een achtergrondkaart in.
+* Dubbelklik op 'Achtergrondkaart'
 
 <img width="508" height="172" alt="image" src="https://github.com/user-attachments/assets/0364c276-2b32-489c-8c98-fdb71d0ff457" />
 
