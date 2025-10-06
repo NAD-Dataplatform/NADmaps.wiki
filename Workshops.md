@@ -36,7 +36,7 @@ Klik linksboven op 'Alles'
 
 <img width="566" height="228" alt="image" src="https://github.com/user-attachments/assets/1983d027-7857-4448-815e-9bd9fbc5a218" />
 
-* Selecteer de plugin.
+* Selecteer de NAD plugin.
 * Klik rechtsonderin op 'Plugin installeren'.
 
 <img width="232" height="118" alt="image" src="https://github.com/user-attachments/assets/6ff6f9e4-1321-4c64-a24f-4e3e2d558206" />
@@ -71,7 +71,7 @@ Later zullen we dit tabblad gebruiken om een andere opmaak te kiezen, op te slaa
 
 **Een locatie zoeken**
 
-Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk dit altijd zichtbaar is in de plugin.
+Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk die altijd zichtbaar is in de plugin.
 
 Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken of op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
 * Probeer dit uit met een gemeente/ plaats/ adres.
@@ -82,7 +82,7 @@ Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
 
 ## Lagen
 
-De achtergrondkaart is een voorbeeld van een laag die is ingeladen. QGIS wordt vooral handig als je meerdere lagen over elkaar heen legt. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolleiding.
+De achtergrondkaart is een voorbeeld van een laag die is ingeladen. In QGIS kun je inzichten creëren door verschillende kaartlagen over elkaar heen te leggen. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolstelsel.
 
 Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Je kunt hier onder andere:
 * Een overzicht zien van alle lagen.
@@ -90,18 +90,18 @@ Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Je kunt h
 * Een laag zichtbaar/ onzichtbaar maken.
 * De opmaak aanpassen.
 
-Het venster is nu nog overzichtelijk omdat we alleen achtergrond kaart hebben ingeladen:
+Met 1 laag ziet het paneel er als volgt uit:
 
 <img width="294" height="216" alt="image" src="https://github.com/user-attachments/assets/63c74fae-1325-429a-b618-938be6f673f3" />
 
-Verwijder deze laag door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
-Het canvas is nu leeg want er is geen laag meer om te tonen.
+Verwijder de achtergrondkaart door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
+Het scherm met de kaart is nu weer wit omdat er geen laag is om weer te geven.
 
 Later zullen we verder op de mogelijkheden voor lagen ingaan.
 
 ## Themasets
 
-Om het makkelijk te maken, zijn er in de plugin Themasets beschikbaar. Het is dan niet nodig om zelf meerdere lagen te openen en een geschikte opmaak te kiezen. Een themaset is een verzameling van lagen en een opmaak per laag. In het plaatje hieronder is te zien welke thema's er beschikbaar zijn, op basis van wensen en behoeften kunnen deze algemene themasets uitgebreid worden.
+Om het makkelijk te maken, zijn er in de plugin Themasets beschikbaar. Het is dan niet nodig om zelf meerdere lagen te openen en een geschikte opmaak te kiezen. Een themaset is een verzameling van lagen en een opmaak per laag. In het plaatje hieronder is te zien welke thema's er beschikbaar zijn, op basis van wensen en behoeften kunnen deze algemene themasets uitgebreid worden. 
 
 <img width="509" height="378" alt="image" src="https://github.com/user-attachments/assets/256b182b-7a1b-42d0-9e3b-3fcd3a27ce0c" />
 
@@ -109,12 +109,17 @@ Als je op een thema klikt dan verschijnt onderin beeld welke lagen en opmaak er 
 
 <img width="479" height="200" alt="image" src="https://github.com/user-attachments/assets/26d3c6f7-9eff-4adc-954f-3d60eb156da5" />
 
-* Laad een thema in door er dubbel op te klikken.
+* Dubbelklik op 'Gemalen'
+De elementen van de themaset worden nu ingeladen.
 
-Hier een voorbeeld van de BRT achtergrondkaart
+<img width="1017" height="802" alt="image" src="https://github.com/user-attachments/assets/c88e29a8-23d5-40a9-aa1a-e1713e79d1a0" />
 
-<img width="1096" height="741" alt="image" src="https://github.com/user-attachments/assets/6378444b-5089-4a52-ac1b-8102071e54ff" />
+De achtergrondkaart is geen onderdeel van de themaset. Om de kaart beter leesbaar te maken is het handig om die ook in te laden.
+* Kies een achtergrond (item 1, 2 of 3) uit het tabblad 'Alle kaartlagen'
 
-## Attributen
+<img width="1023" height="762" alt="image" src="https://github.com/user-attachments/assets/aa6c8d5a-51c0-4ea5-81ad-03f9a06c28fe" />
+
+
+## Exporteren
 
 
