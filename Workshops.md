@@ -171,4 +171,4 @@ We hebben de volgende onderwerpen behandeld:
 * Exports maken
 * Plugin instellingen
 
-<img width="736" height="556" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
