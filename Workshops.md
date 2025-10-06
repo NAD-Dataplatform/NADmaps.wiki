@@ -162,7 +162,7 @@ Deze spreekt voor zich. Als je het vinkje aanzet dan zal de plugin automatisch o
 
 **Einde**
 
-<img width="992" height="558" alt="image" src="https://github.com/user-attachments/assets/ef806bce-11c3-48b4-912e-d3559ce2962d" />
+<img width="736" height="556" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
 
 We hebben de volgende onderwerpen behandeld:
 
