@@ -67,11 +67,13 @@ In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen:
 
 <img width="508" height="172" alt="image" src="https://github.com/user-attachments/assets/0364c276-2b32-489c-8c98-fdb71d0ff457" />
 
+Later zullen we dit tabblad gebruiken om een andere opmaak te kiezen, op te slaan of te verwijderen.
+
 **Een locatie zoeken**
 
 Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk dit altijd zichtbaar is in de plugin.
 
-Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken op op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
+Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken of op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
 * Probeer dit uit met een gemeente/ plaats/ adres.
 
 Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
@@ -80,20 +82,34 @@ Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
 
 ## Lagen
 
+De achtergrondkaart is een voorbeeld van een laag die is ingeladen. QGIS wordt vooral handig als je meerdere lagen over elkaar heen legt. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolleiding.
+
+Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Je kunt hier onder andere:
+* Een overzicht zien van alle lagen.
+* Een laag toevoegen/ verwijderen.
+* Een laag zichtbaar/ onzichtbaar maken.
+* De opmaak aanpassen.
+
+Het venster is nu nog overzichtelijk omdat we alleen achtergrond kaart hebben ingeladen:
+
 <img width="294" height="216" alt="image" src="https://github.com/user-attachments/assets/63c74fae-1325-429a-b618-938be6f673f3" />
 
-Verwijder een laag door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
+Verwijder deze laag door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
 Het canvas is nu leeg want er is geen laag meer om te tonen.
+
+Later zullen we verder op de mogelijkheden voor lagen ingaan.
 
 ## Themasets
 
+Om het makkelijk te maken, zijn er in de plugin Themasets beschikbaar. Het is dan niet nodig om zelf meerdere lagen te openen en een geschikte opmaak te kiezen. Een themaset is een verzameling van lagen en een opmaak per laag. In het plaatje hieronder is te zien welke thema's er beschikbaar zijn, op basis van wensen en behoeften kunnen deze algemene themasets uitgebreid worden.
+
 <img width="509" height="378" alt="image" src="https://github.com/user-attachments/assets/256b182b-7a1b-42d0-9e3b-3fcd3a27ce0c" />
 
-Door een thema eenmaal aan te klikken, wordt er getoond welke lagen er in het thema zitten.
+Als je op een thema klikt dan verschijnt onderin beeld welke lagen en opmaak er in het thema zitten.
 
 <img width="479" height="200" alt="image" src="https://github.com/user-attachments/assets/26d3c6f7-9eff-4adc-954f-3d60eb156da5" />
 
-Door dubbel op een thema te klikken worden de bijbehorende lagen ingeladen.
+* Laad een thema in door er dubbel op te klikken.
 
 Hier een voorbeeld van de BRT achtergrondkaart
 
