@@ -170,24 +170,3 @@ We hebben de volgende onderwerpen behandeld:
 * Plugin instellingen
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
-
-# Verdieping
-
-Nu we de basis onder de knie hebben. 
-
-* Opmaak (kaartlaag met verschillende opmaak opties)
-* Attributen
-* Themaset verdieping (Opslaan, favoriet, plugin vs gebruiker)
-* Kaartlaagtype
-* Coördinatenstelsel
-* Schaal
-* Rotatie
-* ...
-
-# Geavanceerd
-
-* Laad een paar basiskaarten in
-* GWSW informatie inladen
-* Opmaak aanpassen
-* Opslaan als nieuw thema
-* 
