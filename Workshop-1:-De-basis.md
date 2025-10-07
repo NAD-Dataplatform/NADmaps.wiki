@@ -45,6 +45,12 @@ Er is nu een NAD knopje toegevoegd.
 9. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
 
 # Aan de slag!
+
+## Help functie
+Nog even vooraf: In de plugin is rechts bovenin een vraagtekentje zichtbaar, als je hierop klikt dan wordt de Wiki geopend waar uitleg te vinden is.
+
+<img width="509" height="94" alt="image" src="https://github.com/user-attachments/assets/ee376bd9-3f52-4946-acc3-272bd806c723" />
+
 ## Je eerste kaart inladen
 Nu de plugin succesvol is geïnstalleerd, kunnen we een kaart inladen.
 1. Open het tabblad 'Alle kaartlagen'. Hier staat een grote lijst met allemaal kaartlagen die publiek beschikbaar zijn.
