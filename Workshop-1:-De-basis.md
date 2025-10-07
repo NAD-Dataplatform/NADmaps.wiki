@@ -10,7 +10,7 @@ Na deze workshop kun je:
 * Kaartlagen toevoegen vanuit de NAD plugin.
 * Een export maken naar afbeelding of pdf.
 
-## Plugin installeren
+# Plugin installeren
 
 Er zijn verschillende manieren om kaartlagen te openen in QGIS. Voor deze workshop gaan we gebruik maken van de NAD plugin.
 
@@ -44,7 +44,7 @@ Er is nu een NAD knopje toegevoegd.
 8. Klik hierop om de plugin te starten.
 9. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
 
-
+# Aan de slag!
 ## Je eerste kaart inladen
 Nu de plugin succesvol is geïnstalleerd, kunnen we een kaart inladen.
 1. Open het tabblad 'Alle kaartlagen'. Hier staat een grote lijst met allemaal kaartlagen die publiek beschikbaar zijn.
@@ -146,7 +146,7 @@ De volgende keer dat je de NAD plugin opstart, zal de plugin automatisch zoomen 
 Deze spreekt voor zich. Als je het vinkje aanzet dan zal de plugin automatisch openen nadat QGIS opgestart is.
 1. Zet het vinkje aan.
 
-## Afronding
+# Afronding
 
 We hebben de volgende onderwerpen behandeld:
 
