@@ -126,7 +126,7 @@ Nu zie je dat de verschillende opties zijn verschenen en automatisch een ondersc
 
 <img width="789" height="390" alt="image" src="https://github.com/user-attachments/assets/5956fa5f-5b17-4e8f-b5c1-12daaa843ee3" />
 
-## Schaal en rotatie
+# Schaal en rotatie
 
 Als de juiste kaartlagen zijn ingeladen, de lagen de juiste opmaak hebben gekregen en het juiste gebied in beeld is, is het soms handig om hier een export van te maken. Dat hebben we in de eerste workshop al gedaan. Er worden hier nog 2 extra opties toegelicht.
 
