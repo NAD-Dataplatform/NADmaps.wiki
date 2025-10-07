@@ -80,9 +80,61 @@ Er verschijnt een nieuw venster:
 
 DLP VIOLATION
 
+Deze informatie is niet makkelijk leesbaar omdat QGIS probeert een HTML weergave te tonen.
+* Klik op de tekst 'HTML' en kies voor 'Object'
 
+DLP VIOLATION
 
-asdf
+Nu is zichtbaar welke informatievelden er allemaal beschikbaar zijn. Tot zover niets nieuws, we hebben al eerder attribuutinformatie bekeken. Om nu de overstap naar opmaak te maken, gaan we de opmaak aanpassen op basis van attribuutinformatie. 
+
+* Ga naar het tabblad 'Actieve lagen' (in de plugin).
+* Selecteer de CBS laag.
+* Onderin komt nu de optie beschikbaar om een opmaak te kiezen.
+* Klik op de tekst 'Default' en kies een andere opmaak uit de (enorme) lijst.
+* Bevestig de opmaak door op 'Opmaak laden' te klikken.
+  * In het voorbeeld hieronder is gekozen voor 'Wijk aantal inkomensontvangers'.
+
+<img width="857" height="617" alt="image" src="https://github.com/user-attachments/assets/1dd72713-6024-4b39-a953-441f24f27d09" />
+
+Sommige kaartlagen hebben deze opmaakopties beschikbaar en andere niet. Als er geen opmaak gekozen kan worden dan is er nog de mogelijkheid om zelf de standaard opmaak aan te passen.
+
+* Verwijder alle kaartlagen behalve de achtergrondkaart
+* Laad de laag 'Pijnacker-Nootdorp: Rioolleiding' vanuit het tabblad 'Alle kaartlagen'
+* Zoom naar een locatie in Pijnacker-Nootdorp
+
+<img width="927" height="676" alt="image" src="https://github.com/user-attachments/assets/bc19c7e5-999c-4148-8c35-b8b87f145ea5" />
+
+Je ziet dat de rioolleiding nu bijna niet zichtbaar is. Zelf als je inzoomt naar een straat. Hieronder een voorbeeld na het inzoomen naar een straat. Je ziet dat er twee leidingen naast elkaar liggen maar in de opmaak is geen onderscheid gemaakt in wat voor type leiding het is. Waarschijnlijk is er 1 leiding voor vuilwater en 1 leiding voor hemelwater.
+
+<img width="813" height="384" alt="image" src="https://github.com/user-attachments/assets/e8f0d9ce-7a4f-4ff2-968d-06d090c31d9e" />
+
+* Kies weer voor de objecten identificeren cursor
+* Klik een leiding aan
+  * Je ziet dat er een veld voor 'Stelseltype' is (in het voorbeeld hieronder is het een vuilwaterriool)
+
+<img width="560" height="553" alt="image" src="https://github.com/user-attachments/assets/eeb38fb0-413d-4b7d-82ee-1213454f3293" />
+
+De informatie in de velden kunnen we gebruiken om de opmaak van de lijntjes aan te passen. Dat gaan we nu doorvoeren.
+
+* Dubbelklik op de laag 'Pijnacker-Nootdorp: Rioolleiding'
+* Er verschijnt een venster met extra informatie over de laag
+
+DLP: Opmaak_PN
+
+* Klik op het tabblad 'Symbologie' 
+* Bovenin staat nu 'Enkel symbool' wijzig dit naar 'Categorieën'
+* Bij 'Waarde' kun je nu een veld kiezen. kies voor 'Stelseltype'
+* Om alle variaties uit te lezen, klik je onderin op 'Classificeren'
+  * Heel even geduld ...
+* Nu zie je dat de verschillende opties zijn verschenen en automatisch een onderscheidende kleur hebben gekregen
+* Dubbelklik op de tekst onder de kolom 'Legenda' om de tekst aan te passen
+* Dubbelklik op het kleurtje in de kolom 'Symbool' om de kleur en breedte aan te passen
+* Klik onderin op 'Toepassen'
+
+Het zou er nu zo uit kunnen zien:
+
+<img width="789" height="390" alt="image" src="https://github.com/user-attachments/assets/5956fa5f-5b17-4e8f-b5c1-12daaa843ee3" />
+
 
 * Opmaak (kaartlaag met verschillende opmaak opties)
 * Attributen
