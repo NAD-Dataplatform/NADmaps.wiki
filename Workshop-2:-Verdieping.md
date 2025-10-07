@@ -1,7 +1,7 @@
 Nu we de basis onder de knie hebben, gaan we dieper in op de functionaliteiten die we in de basis workshop gezien hebben.
 
-Na deze 2e workshop kun je:
-* Items binnen een laag
+Na deze workshop kun je:
+* Items binnen een laag aan en uitzetten
 * Attributen bekijken (data achter de visuele representatie)
 * Opmaak wijzigen
 * Schaal en rotatie wijzigen
@@ -28,7 +28,6 @@ Als je in het lagenpaneel de lagen uitklapt dan ziet het er als volgt uit:
 
 <img width="289" height="552" alt="image" src="https://github.com/user-attachments/assets/82860fe9-b75b-438b-a304-0433f26b1184" />
 
-
 * Zet wat items uit en zie dat dit direct zichtbaar wordt op de kaart
 
 ## Attributen
@@ -49,9 +48,9 @@ Als we informatie willen bekijken van bijvoorbeeld een rioolput dan moet eerst d
 
 <img width="226" height="46" alt="image" src="https://github.com/user-attachments/assets/51a0e8f4-12e4-451d-8e36-a7fd8a9ceb77" />
 
-Met deze instelling kan per laag informatie opgevraagd worden. Let er hierbij op dat je eerst de laag van je informatie wil zien, actief maakt.
+Met deze instelling kan per laag informatie opgevraagd worden. Let er hierbij op dat je eerst de laag actief maakt waarvan je informatie wil zien.
 * Klik eenmaal op de laag 'Rioolput' in het lagenpaneel. Deze is nu actief gemaakt.
-* Klik nu eenmaal op een cirkel van een rioolput. Er opent nu een extra schermpje.
+* Klik nu eenmaal op een cirkel van een rioolput. Er opent een extra schermpje.
 
 <img width="475" height="553" alt="image" src="https://github.com/user-attachments/assets/a50f825c-c481-4891-ab87-317b31bfd934" />
 
@@ -64,9 +63,9 @@ In het schermpje wordt nu informatie van de leiding getoond omdat deze laag acti
 
 ## Opmaak
 
-Op basis van de data die in een kaartlaag zit, kan verschillende opmaak gekozen worden. Een mooi voorbeeld hiervan zijn de kaartlagen van CBS. Hier gaan we in dit onderdeel mee aan de slag.
+Op basis van de data die in een kaartlaag zit, kunnen verschillende opmaakopties gekozen worden. Een mooi voorbeeld hiervan is een CBS kaartlaag. Hier gaan we in dit onderdeel mee aan de slag.
 
-* Verwijder de riolering (Rioolput en Rioolleiding) uit het lagenpaneel.
+* Verwijder alle lagen behalve de achtergrondkaart
 * Laad nu de laag 'CBS wijken 2019'
 
 Over de achtergrondkaart is nu een laag met de contouren van wijken getoond.
@@ -74,29 +73,31 @@ Over de achtergrondkaart is nu een laag met de contouren van wijken getoond.
 <img width="913" height="683" alt="image" src="https://github.com/user-attachments/assets/65868b49-2802-4fa3-9318-38234f759cf5" />
 
 De kaartlaag van het CBS bevat nog veel meer informatie dan alleen de grenzen van wijken.
-* Schakel weer over naar de attributen cursor en klik een wijk aan (vergeet niet om de CBS laag te selecteren in het lagenpaneel).
+* Schakel weer over naar de attributen cursor 
+* Maak de CBS laag actief door er eenmaal op te klikken
+* Klik op een wijk
 
 Er verschijnt een nieuw venster:
 
-DLP VIOLATION
+DLP CBS_html_attribuut
 
 Deze informatie is niet makkelijk leesbaar omdat QGIS probeert een HTML weergave te tonen.
 * Klik op de tekst 'HTML' en kies voor 'Object'
 
-DLP VIOLATION
+DLP CBS_object_attribuut
 
 Nu is zichtbaar welke informatievelden er allemaal beschikbaar zijn. Tot zover niets nieuws, we hebben al eerder attribuutinformatie bekeken. Om nu de overstap naar opmaak te maken, gaan we de opmaak aanpassen op basis van attribuutinformatie. 
 
-* Ga naar het tabblad 'Actieve lagen' (in de plugin).
-* Selecteer de CBS laag.
+* Ga, in de plugin, naar het tabblad 'Actieve lagen'.
+* Selecteer de CBS laag (ook in de plugin).
 * Onderin komt nu de optie beschikbaar om een opmaak te kiezen.
-* Klik op de tekst 'Default' en kies een andere opmaak uit de (enorme) lijst.
+* Klik op de tekst 'Default' en kies een andere opmaak uit de lijst.
 * Bevestig de opmaak door op 'Opmaak laden' te klikken.
   * In het voorbeeld hieronder is gekozen voor 'Wijk aantal inkomensontvangers'.
 
 <img width="857" height="617" alt="image" src="https://github.com/user-attachments/assets/1dd72713-6024-4b39-a953-441f24f27d09" />
 
-Sommige kaartlagen hebben deze opmaakopties beschikbaar en andere niet. Als er geen opmaak gekozen kan worden dan is er nog de mogelijkheid om zelf de standaard opmaak aan te passen.
+Sommige kaartlagen hebben deze opmaakopties beschikbaar en andere niet. Als er geen opmaak gekozen kan worden dan is er nog de mogelijkheid om zelf de opmaak aan te passen.
 
 * Verwijder alle kaartlagen behalve de achtergrondkaart
 * Laad de laag 'Pijnacker-Nootdorp: Rioolleiding' vanuit het tabblad 'Alle kaartlagen'
@@ -104,11 +105,11 @@ Sommige kaartlagen hebben deze opmaakopties beschikbaar en andere niet. Als er g
 
 <img width="927" height="676" alt="image" src="https://github.com/user-attachments/assets/bc19c7e5-999c-4148-8c35-b8b87f145ea5" />
 
-Je ziet dat de rioolleiding nu bijna niet zichtbaar is. Zelf als je inzoomt naar een straat. Hieronder een voorbeeld na het inzoomen naar een straat. Je ziet dat er twee leidingen naast elkaar liggen maar in de opmaak is geen onderscheid gemaakt in wat voor type leiding het is. Waarschijnlijk is er 1 leiding voor vuilwater en 1 leiding voor hemelwater.
+Je ziet dat de rioolleiding nu bijna niet zichtbaar is, zelfs als je inzoomt naar een straat. Hieronder een voorbeeld na het inzoomen naar een straat. Je ziet dat er twee leidingen naast elkaar liggen maar in de opmaak is geen onderscheid gemaakt in wat voor type leiding het is. Waarschijnlijk is er 1 leiding voor vuilwater en 1 leiding voor hemelwater.
 
 <img width="813" height="384" alt="image" src="https://github.com/user-attachments/assets/e8f0d9ce-7a4f-4ff2-968d-06d090c31d9e" />
 
-* Kies weer voor de objecten identificeren cursor
+* Schakel de cursor weer van het handje naar de attributen cursor
 * Klik een leiding aan
   * Je ziet dat er een veld voor 'Stelseltype' is (in het voorbeeld hieronder is het een vuilwaterriool)
 
@@ -121,9 +122,11 @@ De informatie in de velden kunnen we gebruiken om de opmaak van de lijntjes aan 
 
 DLP: Opmaak_PN
 
-* Klik op het tabblad 'Symbologie' 
-* Bovenin staat nu 'Enkel symbool' wijzig dit naar 'Categorieën'
-* Bij 'Waarde' kun je nu een veld kiezen. kies voor 'Stelseltype'
+* Klik op het tabblad 'Symbologie'
+* Bovenin staat nu 'Enkel symbool'
+  * Wijzig dit naar 'Categorieën'
+* Bij 'Waarde' kun je nu een veld kiezen
+  * Kies voor 'Stelseltype'
 * Om alle variaties uit te lezen, klik je onderin op 'Classificeren'
   * Heel even geduld ...
 * Nu zie je dat de verschillende opties zijn verschenen en automatisch een onderscheidende kleur hebben gekregen
@@ -134,6 +137,11 @@ DLP: Opmaak_PN
 Het zou er nu zo uit kunnen zien:
 
 <img width="789" height="390" alt="image" src="https://github.com/user-attachments/assets/5956fa5f-5b17-4e8f-b5c1-12daaa843ee3" />
+
+## Schaal en rotatie
+
+Als de juiste kaartlagen zijn ingeladen, de lagen de juiste opmaak hebben gekregen en het juiste gebied in beeld is, is het soms handig om hier een export van te maken. Dat hebben we in de eerste workshop al gedaan. Er worden hier nog 2 extra opties toegelicht.
+
 
 
 * Opmaak (kaartlaag met verschillende opmaak opties)
