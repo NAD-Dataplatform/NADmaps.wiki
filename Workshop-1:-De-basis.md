@@ -87,13 +87,7 @@ Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie 
 3. De legenda van een laag open- of dichtklappen
 4. Een laag zichtbaar of onzichtbaar maken
 
-Met 1 laag ziet het paneel er als volgt uit:
-<img width="294" height="216" alt="image" src="https://github.com/user-attachments/assets/63c74fae-1325-429a-b618-938be6f673f3" />
-
-Verwijder de achtergrondkaart door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
-Het scherm met de kaart is nu weer wit omdat er geen laag is om weer te geven.
-
-Later zullen we verder op de mogelijkheden voor lagen ingaan.
+Verwijder de achtergrondkaart door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken. Het scherm met de kaart is nu weer wit omdat er geen laag is om weer te geven. Later zullen we verder op de mogelijkheden voor lagen ingaan.
 
 ## Themasets
 
