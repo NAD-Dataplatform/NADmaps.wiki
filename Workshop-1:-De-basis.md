@@ -1,5 +1,3 @@
-# De basis
-
 In deze workshop verkennen we de basisfunctionaliteiten van QGIS en de NAD plugin.
 
 Benodigdheden:
