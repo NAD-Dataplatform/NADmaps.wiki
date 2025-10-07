@@ -139,13 +139,8 @@ Het zou er nu zo uit kunnen zien:
 
 Als de juiste kaartlagen zijn ingeladen, de lagen de juiste opmaak hebben gekregen en het juiste gebied in beeld is, is het soms handig om hier een export van te maken. Dat hebben we in de eerste workshop al gedaan. Er worden hier nog 2 extra opties toegelicht.
 
+Standaard is het noorden aan de bovenkant en wordt de schaal dynamisch aangepast afhankelijk van hoever je inzoomt. Het is mogelijk om dit handmatig aan te passen zodat je bijvoorbeeld een rotatie van 45 graden hebt en een schaal van 1:2500. Gebruik hiervoor de balk onderin QGIS.
 
+<img width="850" height="30" alt="image" src="https://github.com/user-attachments/assets/6bee8ccb-ccaa-461b-a5a4-db825e2bca5f" />
 
-* Opmaak (kaartlaag met verschillende opmaak opties)
-* Attributen
-* Themaset verdieping (Opslaan, favoriet, plugin vs gebruiker)
-* Kaartlaagtype
-* Coördinatenstelsel
-* Schaal
-* Rotatie
-* ...
+Als je nu een export maakt met een Noordpijl dan zul je zien dat deze 45 graden is meegedraaid zodat deze nog steeds naar het noorden wijst. Ook de schaal heeft nu een 'nette' verhouding.
