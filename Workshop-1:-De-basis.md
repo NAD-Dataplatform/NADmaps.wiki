@@ -79,14 +79,15 @@ Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
 
 De achtergrondkaart is een voorbeeld van een laag die is ingeladen. In QGIS kun je inzichten creëren door verschillende kaartlagen over elkaar heen te leggen. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolstelsel.
 
-Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Je kunt hier onder andere:
-* Een overzicht zien van alle lagen.
-* Een laag toevoegen/ verwijderen.
-* Een laag zichtbaar/ onzichtbaar maken.
-* De opmaak aanpassen.
+Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie je het overzicht van alle ingeladen kaartlagen.
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b6b02023-ecc0-466d-82c0-ecb863c7ea47" />
+
+1. De opmaak aanpassen van een geselecteerde laag
+2. Een geselecteerde laag verwijderen
+3. De legenda van een laag open- of dichtklappen
+4. Een laag zichtbaar of onzichtbaar maken
 
 Met 1 laag ziet het paneel er als volgt uit:
-
 <img width="294" height="216" alt="image" src="https://github.com/user-attachments/assets/63c74fae-1325-429a-b618-938be6f673f3" />
 
 Verwijder de achtergrondkaart door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken.
