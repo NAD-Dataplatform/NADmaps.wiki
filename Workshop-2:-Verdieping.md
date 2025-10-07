@@ -1,5 +1,3 @@
-# Verdieping
-
 Nu we de basis onder de knie hebben, gaan we dieper in op de functionaliteiten die we in de basis workshop gezien hebben.
 Na deze 2e workshop kun je:
 
