@@ -135,18 +135,18 @@ Voor deze workshop beperken we ons tot het tabje 'Werkgebied' en 'Automatisch op
 
 Het is meestal niet nodig om een kaart van heel Nederland in te laden. Met deze optie kun je een standaard werkgebied opslaan en vervolgens een vinkje aanzetten om hier naartoe te zoomen als de plugin wordt gestart.
 
-* Zoek bovenin naar een locatie en bevestig de zoekopdracht (QGIS zoomt nu naar deze locatie).
-* Klik vervolgens bij 'Werkgebied' op 'Opslaan' de zoekopdracht wordt nu overgenomen in het tekstveld.
-* Zet nu het vinkje 'Zoom naar dit gebied bij opstarten aan'
+1. Zoek bovenin naar een locatie en bevestig de zoekopdracht (QGIS zoomt nu naar deze locatie).
+2. Klik vervolgens bij 'Werkgebied' op 'Opslaan' de zoekopdracht wordt nu overgenomen in het tekstveld.
+3. Zet nu het vinkje 'Zoom naar dit gebied bij opstarten aan'
 
 De volgende keer dat je de NAD plugin opstart, zal de plugin automatisch zoomen naar de opgeslagen locatie.
 
 **Automatisch opstarten**
 
 Deze spreekt voor zich. Als je het vinkje aanzet dan zal de plugin automatisch openen nadat QGIS opgestart is.
-* Zet het vinkje aan.
+1. Zet het vinkje aan.
 
-**Afronding**
+## Afronding
 
 We hebben de volgende onderwerpen behandeld:
 
