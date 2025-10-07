@@ -76,12 +76,12 @@ De kaartlaag van het CBS bevat nog veel meer informatie dan alleen de grenzen va
 
 Er verschijnt een nieuw venster:
 
-DLP CBS_html_attribuut
+<img width="506" height="117" alt="image" src="https://github.com/user-attachments/assets/b13163d8-5459-487f-a4cb-d7293f0d7ce0" />
 
 Deze informatie is niet makkelijk leesbaar omdat QGIS probeert een HTML weergave te tonen.
 * Klik op de tekst 'HTML' en kies voor 'Object'
 
-DLP CBS_object_attribuut
+<img width="497" height="482" alt="image" src="https://github.com/user-attachments/assets/d6f736d1-ba4e-482c-9a36-f45dbe339c2d" />
 
 Nu is zichtbaar welke informatievelden er allemaal beschikbaar zijn. Tot zover niets nieuws, we hebben al eerder attribuutinformatie bekeken. Om nu de overstap naar opmaak te maken, gaan we de opmaak aanpassen op basis van attribuutinformatie. 
 
@@ -117,7 +117,7 @@ De informatie in de velden kunnen we gebruiken om de opmaak van de lijntjes aan 
 * Dubbelklik op de laag 'Pijnacker-Nootdorp: Rioolleiding'
 * Er verschijnt een venster met extra informatie over de laag
 
-DLP: Opmaak_PN
+<img width="1100" height="293" alt="image" src="https://github.com/user-attachments/assets/378adc52-3e64-4ed8-9da0-0ade24d494b1" />
 
 * Klik op het tabblad 'Symbologie'
 * Bovenin staat nu 'Enkel symbool'
