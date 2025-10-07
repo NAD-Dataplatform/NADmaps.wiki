@@ -14,10 +14,9 @@ Na deze workshop kun je:
 
 Er zijn verschillende manieren om kaartlagen te openen in QGIS. Voor deze workshop gaan we gebruik maken van de NAD plugin.
 
-* Open QGIS
-
-Ga naar de plugin manager:
-* Klik bovenin op 'Plug-ins' > 'Plug-ins beheren en installeren ...'
+1. Open QGIS
+2. Ga naar de plugin manager:
+3. Klik bovenin op 'Plug-ins' > 'Plug-ins beheren en installeren ...'
 
 <img width="718" height="176" alt="image" src="https://github.com/user-attachments/assets/3bf48af5-e597-4a05-a991-30728d5d7e9c" />
 
@@ -25,17 +24,16 @@ De Plug-in manager wordt geopend, dit ziet er als volgt uit
 
 <img width="748" height="303" alt="image" src="https://github.com/user-attachments/assets/3a4b1b8f-1613-4cb9-8031-4a28208fb208" />
 
-Klik linksboven op 'Alles'
+4. Klik linksboven op 'Alles'
 
 <img width="745" height="314" alt="image" src="https://github.com/user-attachments/assets/547f8686-82c1-412d-ab2f-dccb539cdb2e" />
 
-* Typ in de zoekbalk 'NAD waterketen kaarten'.
-* Er blijft 1 zoekresultaat over.
+5. Typ in de zoekbalk 'NAD waterketen kaarten'. Er blijft 1 zoekresultaat over.
 
 <img width="566" height="228" alt="image" src="https://github.com/user-attachments/assets/1983d027-7857-4448-815e-9bd9fbc5a218" />
 
-* Selecteer de NAD plugin.
-* Klik rechtsonderin op 'Plugin installeren'.
+6. Selecteer de NAD plugin.
+7. Klik rechtsonderin op 'Plugin installeren'.
 
 <img width="232" height="118" alt="image" src="https://github.com/user-attachments/assets/6ff6f9e4-1321-4c64-a24f-4e3e2d558206" />
 
@@ -43,9 +41,8 @@ Er is nu een NAD knopje toegevoegd.
 
 <img width="43" height="36" alt="image" src="https://github.com/user-attachments/assets/92cfe449-389f-4826-9ebf-408016dc7714" />
 
-* Klik hierop om de plugin te starten.
-
-Werkmap kiezen nog toevoegen
+8. Klik hierop om de plugin te starten.
+9. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
 
 ## Je eerste kaart inladen
 
