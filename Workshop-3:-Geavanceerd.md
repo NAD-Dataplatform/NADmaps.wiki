@@ -1,11 +1,47 @@
-# Geavanceerd
+Deze laatste workshop bestaat voornamelijk uit oefeningen waar alle elementen van de voorgaande workshops terugkomen. Na deze workshop kun je:
 
-* Laad een paar basiskaarten in
-* GWSW informatie inladen
-* Opmaak aanpassen
-* Opslaan als nieuw thema
-* 
+* Een externe kaart inladen
+* Een thema opslaan
 
-Laatste opdracht: je eigen kaart maken
+We starten weer met een achtergrondkaart en aanvullend gaan we hier een bestand van de GWSW server overheen leggen. Laten we eerst een bestand van de GWSW server downloaden.
+
+* Ga naar de [GWSW website](https://apps.gwsw.nl/)
+* Klik aan de linkerkant op 'Geografisch'
+* Typ in de zoekbalk een gemeente. Bijvoorbeeld 'Maassluis' deze dataset is niet zo groot.
+* Klik daarna op 'Download geo-bestand'
+* Sla de GeoPackage ergens op waar je hem weer terug kunt vinden
+
+<img width="1221" height="390" alt="image" src="https://github.com/user-attachments/assets/07c922f3-26d7-4e44-b30e-88feab232e46" />
+
+Nu gaan we weer aan de slag in QGIS.
+
+* Open QGIS
+* Laad een achtergrondkaart in
+* Ga naar de map waar je de GeoPackage hebt opgeslagen
+* Sleep het bestand in QGIS en bevestig
+* De GWSW data van Maassluis is nu ingelezen
+* Pas de opmaak aan naar wens
+* Laad eventueel andere kaartlagen in
+* Kies eventueel een andere opmaak voor de kaartlaag die je hebt ingeladen
+
+Samenvatting van wat je nu hebt:
+
+* Verschillende kaartlagen
+  * Lokaal
+  * Via een server
+* Aangepaste opmaak
+
+Deze verzameling aan instellingen kun je opslaan als thema. Laten we dit tot slot doen.
+
+* Ga naar het tabblad 'Actieve lagen'
+* Helemaal onderaan staat de optie 'Thema opslaan'
+  * Hier kun je kiezen of je een of meerdere lagen wil opslaan
+* Voer een naam voor het Thema in
+* Als je een selectie wil opslaan:
+  * Houd Ctrl ingedrukt en klik de lagen aan die je wil opslaan
+* Als je alles wil opslaan:
+  * Klik op 'Alle lagen opslaan'
+* Ga naar het tabblad 'Thema's' 
+  * Hier is nu je eigen thema opgeslagen
 
 Afsluiter: leuk dat je deel hebt genomen aan de workshop. Laat het weten als je nog wensen of ideeën hebt voor goede thema's.
