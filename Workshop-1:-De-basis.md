@@ -117,10 +117,10 @@ De achtergrondkaart is geen onderdeel van de themaset. Om de kaart beter leesbaa
 Deze stappen kun je doen om met de exportfunctie aan de slag te gaan.
 * Maak een export van wat er nu zichtbaar is op het scherm.
 * Maak een aantal variaties:
-* * PDF of PNG
-* * Elementen aan/ uit
-* * Papierformaat
-* * Kwaliteit
+  * PDF of PNG
+  * Elementen aan/ uit
+  * Papierformaat
+  * Kwaliteit
 
 ## Instellingen
 
