@@ -1,34 +1,31 @@
 Nu we de basis onder de knie hebben, gaan we dieper in op de functionaliteiten die we in de basis workshop gezien hebben.
 
 Na deze workshop kun je:
-* Items binnen een laag aan en uitzetten
+* Objecten tonen of verbergen via de legenda
 * Attributen bekijken (data achter de visuele representatie)
 * Opmaak wijzigen
 * Schaal en rotatie wijzigen
 
-## Items binnen een laag
+## Legenda-objecten
 
-Vorige keer hebben we gezien dat je een hele laag kunt toevoegen of verwijderen. Vaak is een laag opgebouwd uit losse items die je ook afzonderlijk aan en uit kunt zetten.
+Vorige keer hebben we gezien dat je een hele laag kunt toevoegen of verwijderen. Vaak is een laag opgebouwd uit met een legenda. De objecten in de legenda kan je ook afzonderlijk aan en uitzetten.
 
 Laten we kijken hoe dit er in QGIS uitziet.
 
-* Start QGIS
-* Laad de achtergrondkaart in
-* Laad het thema 'Riolering'
-
-Afhankelijk van hoe ver je bent ingezoomd, zie je nu wel of geen riolering. Om te voorkomen dat er heel veel data wordt ingeladen, gaat QGIS pas data binnenhalen als er ver genoeg ingezoomd is.
-
-* Zoom totdat de riolering zichtbaar wordt.
+1. Start QGIS
+2. Laad de achtergrondkaart in
+3. Laad het thema 'Riolering'
+4. Zoom totdat de riolering zichtbaar wordt. Afhankelijk van hoe ver je bent ingezoomd, zie je nu wel of geen riolering. Om te voorkomen dat er heel veel data wordt ingeladen, gaat QGIS pas data binnenhalen als er ver genoeg ingezoomd is.
 
 Dat ziet er als volgt uit:
 
 <img width="1049" height="712" alt="image" src="https://github.com/user-attachments/assets/8b0d0bc7-8373-4869-b58f-11ce2f5782fd" />
 
-Als je in het lagenpaneel de lagen uitklapt dan ziet het er als volgt uit:
+Als je in het lagenpaneel de lagen uitklapt dan ziet die er zo uit:
 
 <img width="289" height="552" alt="image" src="https://github.com/user-attachments/assets/82860fe9-b75b-438b-a304-0433f26b1184" />
 
-* Zet wat items uit en zie dat dit direct zichtbaar wordt op de kaart
+5. Zet in de legenda wat items uit en zie dat deze objecten niet meer zichtbaar zijn op de kaart
 
 ## Attributen
 
