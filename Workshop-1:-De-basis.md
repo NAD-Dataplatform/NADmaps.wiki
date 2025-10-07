@@ -44,27 +44,23 @@ Er is nu een NAD knopje toegevoegd.
 8. Klik hierop om de plugin te starten.
 9. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
 
+
 ## Je eerste kaart inladen
-
 Nu de plugin succesvol is geïnstalleerd, kunnen we een kaart inladen.
-* Open het tabblad 'Alle kaartlagen'.
-
-Dat ziet er als volgt uit:
+1. Open het tabblad 'Alle kaartlagen'. Hier staat een grote lijst met allemaal kaartlagen die publiek beschikbaar zijn.
 
 <img width="509" height="287" alt="image" src="https://github.com/user-attachments/assets/935f109a-10de-462a-900a-5975f0837465" />
 
-Voor nu laden we alleen een achtergrondkaart in.
-* Dubbelklik op 'Achtergrondkaart'.
+2. Voor nu laden we alleen een achtergrondkaart in. Dubbelklik op 'Achtergrondkaart'. De kaart van Nederland wordt nu zichtbaar. Hier kun je op inzoomen (er zijn zoomknopen in QGIS, maar je kan ook het scroll-wieltje van de muis gebruiken) en heen en weer bewegen (sleep de kaart heen en weer met je linkermuis-knop ingedrukt).
 
-De kaart van Nederland wordt nu zichtbaar. Hier kun je op inzoomen en heen en weer bewegen.
+- Zoomknoppen: <img width="94" height="31" alt="image" src="https://github.com/user-attachments/assets/577d0074-c3ad-47d0-bbbc-8af6660ae2f6" /> 
+- Slepen: <img width="25" height="28" alt="image" src="https://github.com/user-attachments/assets/0241aba1-7e03-45bf-9d53-8e201404fbba" /> 
 
-In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen:
+In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen. Later zullen we dit tabblad gebruiken om een andere opmaak te kiezen, op te slaan of te verwijderen.
 
 <img width="508" height="172" alt="image" src="https://github.com/user-attachments/assets/0364c276-2b32-489c-8c98-fdb71d0ff457" />
 
-Later zullen we dit tabblad gebruiken om een andere opmaak te kiezen, op te slaan of te verwijderen.
-
-**Een locatie zoeken**
+## Een locatie zoeken
 
 Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk die altijd zichtbaar is in de plugin.
 
