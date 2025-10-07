@@ -60,22 +60,13 @@ In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen. Later z
 
 <img width="508" height="172" alt="image" src="https://github.com/user-attachments/assets/0364c276-2b32-489c-8c98-fdb71d0ff457" />
 
-## Een locatie zoeken
-
-Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk die altijd zichtbaar is in de plugin.
-
-Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken of op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
-* Probeer dit uit met een gemeente/ plaats/ adres.
-
-Voorbeeld: Gemeentewerf Pijnacker-Nootdorp
-
-<img width="507" height="186" alt="image" src="https://github.com/user-attachments/assets/d4c8b493-60e7-48b4-a8c7-9329fc6db4a4" />
 
 ## Lagen
 
 De achtergrondkaart is een voorbeeld van een laag die is ingeladen. In QGIS kun je inzichten creëren door verschillende kaartlagen over elkaar heen te leggen. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolstelsel.
 
 Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie je het overzicht van alle ingeladen kaartlagen.
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b6b02023-ecc0-466d-82c0-ecb863c7ea47" />
 
 1. De opmaak aanpassen van een geselecteerde laag
@@ -85,38 +76,47 @@ Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie 
 
 Verwijder de achtergrondkaart door eenmaal op de naam te klikken en dan op het symbooltje met het vierkant met rode vakje rechtsonder te klikken. Het scherm met de kaart is nu weer wit omdat er geen laag is om weer te geven. Later zullen we verder op de mogelijkheden voor lagen ingaan.
 
+
+## Een locatie zoeken
+
+Naast inzoomen en schuiven op de kaart is het ook mogelijk om een locatie te zoeken via de zoekbalk die altijd zichtbaar is in de plugin.
+
+Zodra je begint met typen, verschijnen er suggesties in beeld. Door een suggestie aan te klikken of op 'Ga naar' te klikken, zoomt QGIS naar de gekozen locatie.
+1. Laad eerst weer een achtergrondkaart in. Ga naar het tabblad 'Alle kaartlagen' en dubbelklik op de 'Achtergrondkaart'.
+2. Type in de bovenste zoekbalk (_Typ de naam van een gemeente of buurt..._) een gemeente/ plaats/ adres naar keuze. In dit voorbeeld vulden we het adres in van de Gemeentewerf Pijnacker-Nootdorp:
+
+<img width="507" height="186" alt="image" src="https://github.com/user-attachments/assets/d4c8b493-60e7-48b4-a8c7-9329fc6db4a4" />
+
+
 ## Themasets
 
 Om het makkelijk te maken, zijn er in de plugin Themasets beschikbaar. Het is dan niet nodig om zelf meerdere lagen te openen en een geschikte opmaak te kiezen. Een themaset is een verzameling van lagen en een opmaak per laag. In het plaatje hieronder is te zien welke thema's er beschikbaar zijn, op basis van wensen en behoeften kunnen deze algemene themasets uitgebreid worden. 
 
 <img width="509" height="378" alt="image" src="https://github.com/user-attachments/assets/256b182b-7a1b-42d0-9e3b-3fcd3a27ce0c" />
 
-Als je op een thema klikt dan verschijnt onderin beeld welke lagen en opmaak er in het thema zitten.
+1. Selecteer de 'Gemalen' themaset. Als je op een thema klikt dan verschijnt onderin beeld welke lagen en opmaak er in het thema zitten.
 
 <img width="479" height="200" alt="image" src="https://github.com/user-attachments/assets/26d3c6f7-9eff-4adc-954f-3d60eb156da5" />
 
-* Dubbelklik op 'Gemalen'
-De elementen van de themaset worden nu ingeladen.
+2. Dubbelklik op 'Gemalen'. De elementen van de themaset worden nu ingeladen.
 
-<img width="1017" height="802" alt="image" src="https://github.com/user-attachments/assets/c88e29a8-23d5-40a9-aa1a-e1713e79d1a0" />
-
-De achtergrondkaart is geen onderdeel van de themaset. Om de kaart beter leesbaar te maken is het handig om die ook in te laden.
-* Kies een achtergrond (item 1, 2 of 3) uit het tabblad 'Alle kaartlagen'
-
-<img width="1023" height="762" alt="image" src="https://github.com/user-attachments/assets/aa6c8d5a-51c0-4ea5-81ad-03f9a06c28fe" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/aa6c8d5a-51c0-4ea5-81ad-03f9a06c28fe" />
 
 
 ## Exporteren
 
 [De exportfunctie wordt uitgebreid uitgelegd in dit onderdeel van de wiki](https://github.com/NAD-Dataplatform/NADmaps/wiki/2.-Gebruik-plugin#exporteren)
 
-Deze stappen kun je doen om met de exportfunctie aan de slag te gaan.
-* Maak een export van wat er nu zichtbaar is op het scherm.
-* Maak een aantal variaties:
-  * PDF of PNG
-  * Elementen aan/ uit
-  * Papierformaat
-  * Kwaliteit
+In deze workshop gaan we een afbeelding maken van de gemalen-kaart op de gewenste locatie. 
+1. Ga naar 'Exporteren' tabblad
+2. Stel instellingen in
+
+<img width="502" height="499" alt="image" src="https://github.com/user-attachments/assets/05f2834f-89e3-47d6-abdb-d1637e8e08d8" />
+
+3. Zoek het bestand op in de werkmap en controleer het resultaat
+
+<img width="800" alt="gemalen" src="https://github.com/user-attachments/assets/3ce4313a-479e-4acf-9079-71043186da51" />
+
 
 ## Instellingen
 
