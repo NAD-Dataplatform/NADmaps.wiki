@@ -175,11 +175,21 @@ We hebben de volgende onderwerpen behandeld:
 
 # Verdieping
 
+Nu we de basis onder de knie hebben. 
+
 * Opmaak (kaartlaag met verschillende opmaak opties)
 * Attributen
 * Themaset verdieping (Opslaan, favoriet, plugin vs gebruiker)
 * Kaartlaagtype
-* Coordinaatstelsel
+* Coördinatenstelsel
 * Schaal
 * Rotatie
 * ...
+
+# Geavanceerd
+
+* Laad een paar basiskaarten in
+* GWSW informatie inladen
+* Opmaak aanpassen
+* Opslaan als nieuw thema
+* 
