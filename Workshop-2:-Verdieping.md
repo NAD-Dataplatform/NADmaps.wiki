@@ -28,10 +28,8 @@ Als je in het lagenpaneel de lagen uitklapt dan ziet het er als volgt uit:
 
 <img width="289" height="552" alt="image" src="https://github.com/user-attachments/assets/82860fe9-b75b-438b-a304-0433f26b1184" />
 
-* Zet eens wat items uit en zie dat de dit direct zichtbaar wordt op de kaart
 
-Later komen we weer terug bij het lagenpaneel. Nu gaan we eerst aanvullende informatie bekijken.
-
+* Zet wat items uit en zie dat dit direct zichtbaar wordt op de kaart
 
 ## Attributen
 
@@ -63,6 +61,25 @@ In dit scherm wordt alle informatie getoond die voor die specifieke put is opges
 * Klik nogmaals op de plek van de put
 
 In het schermpje wordt nu informatie van de leiding getoond omdat deze laag actief is gemaakt.
+
+## Opmaak
+
+Op basis van de data die in een kaartlaag zit, kan verschillende opmaak gekozen worden. Een mooi voorbeeld hiervan zijn de kaartlagen van CBS. Hier gaan we in dit onderdeel mee aan de slag.
+
+* Verwijder de riolering (Rioolput en Rioolleiding) uit het lagenpaneel.
+* Laad nu de laag 'CBS wijken 2019'
+
+Over de achtergrondkaart is nu een laag met de contouren van wijken getoond.
+
+<img width="913" height="683" alt="image" src="https://github.com/user-attachments/assets/65868b49-2802-4fa3-9318-38234f759cf5" />
+
+De kaartlaag van het CBS bevat nog veel meer informatie dan alleen de grenzen van wijken.
+* Schakel weer over naar de attributen cursor en klik een wijk aan (vergeet niet om de CBS laag te selecteren in het lagenpaneel).
+
+Er verschijnt een nieuw venster:
+
+DLP VIOLATION
+
 
 
 asdf
