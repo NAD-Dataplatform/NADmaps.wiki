@@ -5,6 +5,8 @@ Na deze 2e workshop kun je:
 * Opmaak wijzigen
 * Schaal en rotatie wijzigen
 
+asdf
+
 * Opmaak (kaartlaag met verschillende opmaak opties)
 * Attributen
 * Themaset verdieping (Opslaan, favoriet, plugin vs gebruiker)
