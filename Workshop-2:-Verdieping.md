@@ -52,11 +52,17 @@ Als we informatie willen bekijken van bijvoorbeeld een rioolput dan moet eerst d
 <img width="226" height="46" alt="image" src="https://github.com/user-attachments/assets/51a0e8f4-12e4-451d-8e36-a7fd8a9ceb77" />
 
 Met deze instelling kan per laag informatie opgevraagd worden. Let er hierbij op dat je eerst de laag van je informatie wil zien, actief maakt.
-* Klik eenmaal op de laag 'Rioolput'. Deze is nu actief gemaakt.
+* Klik eenmaal op de laag 'Rioolput' in het lagenpaneel. Deze is nu actief gemaakt.
 * Klik nu eenmaal op een cirkel van een rioolput. Er opent nu een extra schermpje.
 
 <img width="475" height="553" alt="image" src="https://github.com/user-attachments/assets/a50f825c-c481-4891-ab87-317b31bfd934" />
 
+In dit scherm wordt alle informatie getoond die voor die specifieke put is opgeslagen.
+
+* Maak nu de laag 'Rioolleiding' actief
+* Klik nogmaals op de plek van de put
+
+In het schermpje wordt nu informatie van de leiding getoond omdat deze laag actief is gemaakt.
 
 
 asdf
