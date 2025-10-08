@@ -135,3 +135,14 @@ Standaard is het noorden aan de bovenkant en wordt de schaal dynamisch aangepast
 <img width="850" height="30" alt="image" src="https://github.com/user-attachments/assets/6bee8ccb-ccaa-461b-a5a4-db825e2bca5f" />
 
 Als je nu een export maakt met een Noordpijl dan zul je zien dat deze 45 graden is meegedraaid zodat deze nog steeds naar het noorden wijst. Ook de schaal heeft nu een 'nette' verhouding.
+
+## Afronding
+
+Je kunt nu:
+
+* Objecten tonen en verbergen
+* Attriubuutvelden bekijken
+* Opmaak van lagen aanpassen
+* De schaal en rotatie aanpassen
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7da451a5-4c49-4603-a746-dee35694a2ce" />
