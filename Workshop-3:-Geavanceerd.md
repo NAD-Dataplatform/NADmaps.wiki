@@ -45,3 +45,11 @@ Deze verzameling aan instellingen kun je opslaan als thema. Laten we dit tot slo
   * Hier is nu je eigen thema opgeslagen
 
 Afsluiter: leuk dat je deel hebt genomen aan de workshop. Laat het weten als je nog wensen of ideeën hebt voor goede thema's.
+
+## Afronding
+
+Je kunt nu:
+* Een lokale kaart inladen
+* Je eigen thema's opslaan
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/f8f8b491-6f89-43b7-be57-132c20bde7c3" />
