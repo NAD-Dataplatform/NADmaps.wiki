@@ -103,7 +103,7 @@ Om het makkelijk te maken, zijn er in de plugin Themasets beschikbaar. Het is da
 
 1. Selecteer de 'Gemalen' themaset. Als je op een thema klikt dan verschijnt onderin beeld welke lagen en opmaak er in het thema zitten.
 
-<img width="479" height="200" alt="image" src="https://github.com/user-attachments/assets/26d3c6f7-9eff-4adc-954f-3d60eb156da5" />
+<img width="484" height="206" alt="image" src="https://github.com/user-attachments/assets/0ff349ca-1782-4360-b8a5-77a0ebe0b04a" />
 
 2. Dubbelklik op 'Gemalen'. De elementen van de themaset worden nu ingeladen.
 
