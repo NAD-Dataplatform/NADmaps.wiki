@@ -70,6 +70,7 @@ Over de achtergrondkaart is nu een laag met de contouren van wijken getoond.
 <img width="913" height="683" alt="image" src="https://github.com/user-attachments/assets/65868b49-2802-4fa3-9318-38234f759cf5" />
 
 De kaartlaag van het CBS bevat nog veel meer informatie dan alleen de grenzen van wijken.
+
 3. Schakel weer over naar de attributen cursor 
 4. Maak de CBS laag actief door er eenmaal op te klikken
 5. Klik op een wijk. Er verschijnt een nieuw venster:
