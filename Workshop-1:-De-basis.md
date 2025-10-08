@@ -34,6 +34,7 @@ De Plug-in manager wordt geopend, dit ziet er als volgt uit
 
 6. Selecteer de NAD plugin.
 7. Klik rechtsonderin op 'Plugin installeren'.
+8. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
 
 <img width="232" height="118" alt="image" src="https://github.com/user-attachments/assets/6ff6f9e4-1321-4c64-a24f-4e3e2d558206" />
 
@@ -41,8 +42,7 @@ Er is nu een NAD knopje toegevoegd.
 
 <img width="43" height="36" alt="image" src="https://github.com/user-attachments/assets/92cfe449-389f-4826-9ebf-408016dc7714" />
 
-8. Klik hierop om de plugin te starten.
-9. Je wordt gevraagd om een werkmap te kiezen. Deze werkmap is de plek op je computer waar je onder andere je afbeeldingen opslaat. Browse op je computer en kies een goede locatie.
+9. Klik hierop om de plugin te starten.
 
 # Aan de slag!
 
