@@ -3,7 +3,7 @@ In deze workshop verkennen we de basisfunctionaliteiten van QGIS en de NAD plugi
 Benodigdheden:
 * Een laptop waarop QGIS geïnstalleerd is. [Hier te downloaden](https://qgis.org/download/)
 * Een werkende internetverbinding.
-* Een muis (dit werkt vaak prettiger).
+* Een externe muis (dit werkt vaak prettiger dan een touchpad).
 
 Na deze workshop kun je:
 * Gebruik maken van de NAD plugin.
