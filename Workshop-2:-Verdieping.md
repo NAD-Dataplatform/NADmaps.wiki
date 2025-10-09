@@ -147,3 +147,5 @@ Je kunt nu:
 * De schaal en rotatie aanpassen
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/7da451a5-4c49-4603-a746-dee35694a2ce" />
+
+[Ga verder met workshop 3](https://github.com/NAD-Dataplatform/NADmaps/wiki/Workshop-3:-Geavanceerd)
