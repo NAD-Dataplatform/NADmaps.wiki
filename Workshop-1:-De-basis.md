@@ -165,3 +165,5 @@ We hebben de volgende onderwerpen behandeld:
 * Plugin instellingen
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/ae57a95b-62d3-451b-85cb-a845a3db5857" />
+
+[Ga verder met workshop 2](https://github.com/NAD-Dataplatform/NADmaps/wiki/Workshop-2:-Verdieping)
