@@ -72,9 +72,11 @@ In het tabblad 'Actieve lagen' is nu te zien dat deze laag is ingeladen. Later z
 
 ## Lagen
 
-De achtergrondkaart is een voorbeeld van een laag die is ingeladen. In QGIS kun je inzichten creëren door verschillende kaartlagen over elkaar heen te leggen. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolstelsel.
+De achtergrondkaart is een voorbeeld van een laag die is ingeladen. In QGIS kun je inzichten creëren door verschillende kaartlagen over elkaar heen te leggen. Bijvoorbeeld de achtergrondkaart met daarop alle putten van een rioolstelsel. 
 
-Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie je het overzicht van alle ingeladen kaartlagen.
+Binnen QGIS kun je in het 'Lagen' paneel regie houden over alle lagen. Hier zie je het overzicht van alle ingeladen kaartlagen. 
+
+**Let op! De volgorde van lagen is ook de volgorde zoals het zichtbaar is in het canvas.** Soms is een laag niet zichtbaar omdat hij 'verstopt' zit achter een andere laag. Door de laag in het lagenpaneel naar boven te slepen wordt hij zichtbaar.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b6b02023-ecc0-466d-82c0-ecb863c7ea47" />
 
