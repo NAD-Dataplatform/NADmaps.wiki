@@ -45,6 +45,10 @@ Er is nu een NAD knopje toegevoegd.
 
 9. Klik hierop om de plugin te starten.
 
+10. Controleer of het scherm er net zo uit ziet zoals hieronder. Soms staan er extra panelen open, die kun je sluiten. Het logboekpaneel die je hieronder ziet kun je negeren.
+
+<img width="1920" height="1032" alt="QGIS_scherm" src="https://github.com/user-attachments/assets/3c80c77b-750a-4d51-81ce-155667231199" />
+
 # Aan de slag!
 
 ## Help functie
